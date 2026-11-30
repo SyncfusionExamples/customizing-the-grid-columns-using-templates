@@ -4,7 +4,7 @@
 
 This sample demonstrates how to customize the appearance of Syncfusion [Blazor DataGrid](https://www.syncfusion.com/blazor-components/blazor-datagrid) columns using templates. The implementation focuses on modifying both column headers and column data presentation through template-based rendering. By using templates, developers can replace the standard text-based rendering with customized layouts, images, formatted content, icons, and business-specific visual elements while preserving the DataGrid's data-binding capabilities. This approach is useful when applications require a richer user experience than standard tabular rendering can provide.
 
-## Key Features
+## Features
 
 - Demonstrates customization of DataGrid column headers using header templates.
 - Demonstrates customization of DataGrid column content using column templates.
@@ -17,39 +17,48 @@ This sample demonstrates how to customize the appearance of Syncfusion [Blazor D
 
 ## Prerequisites
 
-- Visual Studio 2022 or Visual Studio Code
-- .NET SDK compatible with the project's target framework
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to Run the Project
+## How to run the project
 
-**Visual Studio 2022**
+**Visual Studio 2026**:
 
-1. Clone or download the repository.
-2. Open the solution file `CustomizingGridUsingTemplate.sln`.
-3. Restore all NuGet packages.
-4. Set the `Server` project as the startup project if required.
-5. Build the solution.
-6. Run the application using `Ctrl+F5`.
+* Checkout this project to a location in your disk.
+* Open the project (`CustomizingGridUsingTemplate.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-**Visual Studio Code**
+**Visual Studio Code**:
 
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Navigate to the Server project directory.
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `CustomizingGridUsingTemplate.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-cd Server
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
-4. Open the local URL displayed in the terminal after the application starts.
+Open the URL displayed in the terminal after the application starts.
 
-## Project Structure
+## Project structure
 
-- `Client/Pages/Index.razor` — contains the DataGrid implementation, column definitions, header template configuration, and column template rendering logic. 
+This sample uses the .NET Blazor WebAssembly (standalone) project structure:
 
-## Support and Feedback
+- `Program.cs` — app entry point; registers the Syncfusion Blazor service.
+- `Pages/Home.razor` — contains the DataGrid implementation, column definitions, header template configuration, and column template rendering logic.
+- `EmployeeData.cs` — sample Employee data model.
+- `Layout/` and `wwwroot/` — layout components and static assets.
+
+## Support and feedback
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
 - To report an issue specific to this sample, open a GitHub issue in this repository.
