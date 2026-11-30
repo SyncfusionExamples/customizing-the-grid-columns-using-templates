@@ -31,14 +31,19 @@ This sample demonstrates how to customize the appearance of Syncfusion [Blazor D
 
 **Visual Studio Code**:
 
-* Checkout this project to a location in your disk.
+* Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Navigate to the repository root.
+* Ensure that you are in the repository root directory where the `CustomizingGridUsingTemplate.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-cd customizing-the-grid-columns-using-templates
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
